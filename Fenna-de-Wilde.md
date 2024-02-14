@@ -35,3 +35,25 @@ Carousel container moet een role="region" of het semantische element section.
 Daarnaast moet het ook een aria-roledescription="carousel" hebben en een aria-labelledby of aria-label.
 
 Vermijd het gebruik van li elements in slides.
+
+*Focus guards
+<dialog></dialog>
+
+* Kleur contrasten
+WAI heeft een kleurcontrast formule gemaakt. 
+Lighthouse-audit checkt dit. 
+In de dev tool kun je ook inspecteren.
+lijnlengte.
+max-width: 60ch; is een goede regel lengte. ch is character unit.
+
+* Alt tekst 
+Is van essentieel belang.
+Correcte semantiek helpt ook erg veel voor screenreaders.
+
+### Wat je nog meer kunt doen
+Skip to content button
+prefers-reduced-moition
+Autoplay moeten gepauzeerd kunnen worden
+zelf leren een screen reader te gebruiken.
+
+focus guards, carrousel, aria-atomic daar krijg ik de kriebels van.
