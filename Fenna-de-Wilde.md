@@ -1,19 +1,20 @@
 # Fenna de Wilde
-Dit gaat grotendeels over react.
 
 ## Biografie
-- afgestudeerd bij CMD
-- Stage bij Build in Amsterdam
-- Werkt bij een Noors bedrijf
-- Phantom crypto wallet
+ Fenna de Wilde is afgestudeerd bij CMD en heeft haar afstudeerstage bij Build Amsterdam gedaan. Ze heeft veel websites ontwikkeld en vind toegankelijkheid erg belangrijk en neemt dit ook mee naar haar werk. Inmiddels werkt ze voor een groot internationaal Noors bedrijf in Amsterdam.
+
+Een deel van de voorbeelden die worden getoond gaan over REACT, ik heb eerlijk gezegd geen idee wat REACT is maar ik heb de naam vaker voorbij horen komen.
 
 ## Toegankelijkheid
+
+Fenna zet de toegangkeleid principes die wij op CMD leren door in haar loopbaan, ondanks dat sommige bedrijven toegankelijkheid niet zo belangrijk vinden.
 
 ### de stack
 NexUS + typescript
 Emotion CSS library
+Hier wordt een deel van de stack weergeven die ze gebruikt heeft bij het bouwen van de site Phantom. Ik heb eerlijk gezegd geen idee wat dit allemaal inhoud.
 
-### Dingen waar ik op let voor toegangkelijheid
+### Dingen waar Fenna op let voor toegangkelijheid
 * Focus states
 :focus-visible pseudo class regristreet echt alleen wanneer je met keyboard focust.
 Design het per element.
@@ -56,4 +57,6 @@ prefers-reduced-moition
 Autoplay moeten gepauzeerd kunnen worden
 zelf leren een screen reader te gebruiken.
 
-focus guards, carrousel, aria-atomic daar krijg ik de kriebels van.
+## Wat vind ik hier van?
+
+focus guards, carrousels, aria-labels daar krijg ik de kriebels van. Ik heb eerlijk gezegd hier niet iets van mee gekregen omdat ik er niks van snapte. Wel vond het stukjes van alt tekst, lijnlengte en kleurcontrast interessant dit begreep ik namelijk wel en is makkelijk toe te passen. Over het algemeen kon ik deze lezing niet goed volgen, maar dat komt denk ik door mijn gebrek aan kennis. 
