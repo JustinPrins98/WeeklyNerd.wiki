@@ -2,11 +2,13 @@
 # Moving Features from JS to CSS & HTML
 
 ## The Rule of Least Power
-The rule of least power/ kies de programeertaal die het minst kant maar net genoeg is om het doel te bereiken dat je voor ogen heb. JS is het meest breekbaar en kan ervoor zorgen dat je zonder dat je het echt doorhebt teveel grote bestanden doorstuurt.
-De mensen die browser maken luisteren tegenwoordig veel meer naar wat developers willen.
+The rule of least power/ kies de programeertaal die het minst kant maar net genoeg is om het doel te bereiken dat je voor ogen heb. Maar waarom zou je The rule of least power toepassen als je ook gewoon veel dingen met Javascript kunt oplossen? Nou Javascript is namelijk het meest breekbaar en kan ervoor zorgen dat je zonder dat je het echt door hebt teveel grote bestanden doorstuurt.
+
+De mensen die browser maken luisteren tegenwoordig veel meer naar wat developers willen. Het web ontwikkeld zich dus in een snel tempo.
 Alles wat je bouwt op het web blijft werken. Maar kijk altijd even of er geen betere manier is om hetzelfde te bereiken.
 
 ## Custom Toggles
+Code om mooie toggles te maken
 ```html
 <label>
   <input type="checkbox"/>
@@ -72,11 +74,7 @@ Position fixed element is lastig om mee te werken want die wordt uit je pagina g
 scroll-snap-type: x or y mandatory proximity;
 scroll-snap-align: start end center;
 ```
-## Dialog
-Heeft een heel klein beetje JS nodig om ze te tonen. Dialog is een nieuw element in HTML.
-
-## Container Queries
-Werken als media queries maar bekijken hoe breed het omliggende element is.
-
 ## wat vind ik hier van?
+
+Deze lezing van Kilian Valkhof vond ik erg veel informatie. Maar ik vond het wel handig aangezien dit over CSS ging want ik vind het leuk om CSS te gebruiken. Ik vond het nuttig om te zien wat er allemaal met CSS mogelijk was en ook hoe simpel alles te coderen was. The Rule of Least Power vond ik ook een interresant principe want wanneer ik iets in javascript maak raak ik al snel de kluts kwijt, ik heb dus sowieso al de voorkeur om zoveel mogelijk met HTML en CSS te coderen. Misschien komt dit ook omdat ik bar weinig van Javascript begrijp en hier nog veel mee moet oefenen, dus mijn mening hierover kan nog veranderen.
 
