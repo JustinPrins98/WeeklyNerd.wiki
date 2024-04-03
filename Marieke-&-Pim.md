@@ -18,3 +18,13 @@ Je mag niet vast komen te zitten wanneer je met een keyboard door een website na
 Alle bewegende elementen moeten na 5 seconden gepauzeerd worden.
 4. Three flashes or below threshold
 Geen enkel element mag 3 keer of meer binnen een seconde flitsen.
+
+
+## Vragen die je jezelf moet stellen
+- Kan de content door iedereen waargenomen worden?
+- Kan de content door iedereen bereikt en gebruikt worden?
+- Kan deze content door iedereen begrepen worden?
+- Is de techniek achter mijn digitale product semantisch correct opgebouwd?
+- Beluister jouw scherm met een screenreader.
+- Ga door je site met het toetsenbord.
+- Test met je doelgroep.
