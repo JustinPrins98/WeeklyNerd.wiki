@@ -64,4 +64,7 @@ Correcte semantiek helpt ook erg veel voor screenreaders.
 
 focus guards, carrousels, aria-labels daar krijg ik de kriebels van. Ik heb eerlijk gezegd hier niet iets van mee gekregen omdat ik er niks van snapte. Wel vond het stukjes van alt tekst, lijnlengte en kleurcontrast interessant dit begreep ik namelijk wel en is makkelijk toe te passen. Over het algemeen kon ik deze lezing niet goed volgen, maar dat komt denk ik door mijn gebrek aan kennis. 
 
+( Geschreven 2 maanden later )
+Nu ik hier 2 maanden later naar terugkijk, begrijp ik ineens veel meer van Fenna's lezing. Aria-labels gebruik ik op dit moment zelf ook, om de toegankelijkheid van mijn web pagina's te ondersteunen. Het carrousel gedeelte vind ik nog steeds ingewikkeld bij deze lezing.
+
 ## Wat ga ik meenmen
