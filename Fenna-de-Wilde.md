@@ -14,23 +14,31 @@ NexUS + typescript
 Emotion CSS library
 Hier wordt een deel van de stack weergeven die ze gebruikt heeft bij het bouwen van de site Phantom. Ik heb eerlijk gezegd geen idee wat dit allemaal inhoud.
 
-### Dingen waar Fenna op let voor toegangkelijheid
+### States
+
 * Focus states
-:focus-visible pseudo class regristreet echt alleen wanneer je met keyboard focust.
+:focus-visible pseudo class registreert echt alleen wanneer je met keyboard focust.
 Design het per element.
+
+### Aria
 
 * Aria attributes
 Aria-label atribuut geeft een label of beschrijvende tekst aan een element. Handig wanneer de zichtbare tekst niet genoeg info bied.
 
-Aria-controls wordt gebruikt om een bedieninfselement te koppelen aan het element dat controlleert. Waardoor screenreaders de verbinging kunnen begrijpen en meer context bieden. Alt property bij img is een beetje vergelijkbaar
+* Aria-control
+Aria-controls wordt gebruikt om een bedieningselement te koppelen aan het element dat controleert. Waardoor screenreaders de verbinding kunnen begrijpen en meer context bieden. Alt property bij img is een beetje vergelijkbaar.
 
+* Aria-expanded
 Aria-expanded geeft de status aan een element schakelt tussen twee states true en false.
 
-Aria-live attribuut vertelkd de screenreaders om dynamische veranderingen aan te kondigen en kent 3 waardes. Off, polite en assertive.
+* Aria-live
+Aria-live attribuut verteld de screenreaders om dynamische veranderingen aan te kondigen en kent 3 waardes. Off, polite en assertive.
 
+* Aria-atomic
 Aria-atomic gaat vaak gepaard met aria-live.
 
-* Carousel 
+### Carousel 
+
 Carrousels toegankelijk maken is verschrikkelijk.
 Carousel container moet een role="region" of het semantische element section.
 Daarnaast moet het ook een aria-roledescription="carousel" hebben en een aria-labelledby of aria-label.
