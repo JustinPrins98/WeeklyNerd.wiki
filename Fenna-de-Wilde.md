@@ -37,22 +37,17 @@ Aria-live attribuut verteld de screenreaders om dynamische veranderingen aan te 
 * Aria-atomic
 Aria-atomic gaat vaak gepaard met aria-live.
 
-### Carousel 
+### Carousel toegankelijkheid
 
 Carrousels toegankelijk maken is verschrikkelijk.
-Carousel container moet een role="region" of het semantische element section.
-Daarnaast moet het ook een aria-roledescription="carousel" hebben en een aria-labelledby of aria-label.
+1. Carousel container moet een role="region" of het semantische element section. Daarnaast moet het ook een aria-roledescription="carousel" hebben en een aria-labelledby of aria-label.
+2. Vermijd het gebruik van li elements in slides.
 
-Vermijd het gebruik van li elements in slides.
 
-*Focus guards
-<dialog></dialog>
+### Kleur contrasten en tekst
+WAI heeft een kleurcontrast formule gemaakt. Lighthouse-audit checkt dit. In de dev tool kun je ook inspecteren.
 
-* Kleur contrasten
-WAI heeft een kleurcontrast formule gemaakt. 
-Lighthouse-audit checkt dit. 
-In de dev tool kun je ook inspecteren.
-lijnlengte.
+### lijnlengte.
 max-width: 60ch; is een goede regel lengte. ch is character unit.
 
 * Alt tekst 
@@ -60,11 +55,13 @@ Is van essentieel belang.
 Correcte semantiek helpt ook erg veel voor screenreaders.
 
 ### Wat je nog meer kunt doen
-Skip to content button
-prefers-reduced-moition
-Autoplay moeten gepauzeerd kunnen worden
-zelf leren een screen reader te gebruiken.
+- Skip to content button
+- prefers-reduced-moition
+- Autoplay moeten gepauzeerd kunnen worden
+- zelf leren een screen reader te gebruiken.
 
-## Wat vind ik hier van?
+## Wat vond ik hier van?
 
 focus guards, carrousels, aria-labels daar krijg ik de kriebels van. Ik heb eerlijk gezegd hier niet iets van mee gekregen omdat ik er niks van snapte. Wel vond het stukjes van alt tekst, lijnlengte en kleurcontrast interessant dit begreep ik namelijk wel en is makkelijk toe te passen. Over het algemeen kon ik deze lezing niet goed volgen, maar dat komt denk ik door mijn gebrek aan kennis. 
+
+## Wat ga ik meenmen
