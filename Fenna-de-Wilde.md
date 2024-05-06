@@ -67,4 +67,6 @@ focus guards, carrousels, aria-labels daar krijg ik de kriebels van. Ik heb eerl
 ( Geschreven 2 maanden later )
 Nu ik hier 2 maanden later naar terugkijk, begrijp ik ineens veel meer van Fenna's lezing. Aria-labels gebruik ik op dit moment zelf ook, om de toegankelijkheid van mijn web pagina's te ondersteunen. Het carrousel gedeelte vind ik nog steeds ingewikkeld bij deze lezing.
 
-## Wat ga ik meenmen
+## Wat ga ik meenemen
+* Ik ga mezelf verdiepen in de verschillende aria-labels en kijken of ik ze ook in mijn projecten kan toepassen.
+* Ik ga voortaan meer opletten op kleur, lijnlengte, regelengte en toegankelijkheid. 
