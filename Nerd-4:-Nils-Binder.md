@@ -34,14 +34,36 @@ margin-inline: max(1.5rem, ((100% - 75rem) /2));
 
 Het is handig om designers te vertellen met welke units ze kunnen werken. Met Figma kun je met andere units werken in de dev mode. Niels vertelde welke units beschikbaar waren op CSS. Een hoop van deze units kende ik nog niet.
 
-dvw/dvh ="viewport width" and "viewport height," 
-ch = character width
-vi/vb = viewport inline direction/viewport-percentage gebaseerd op de browser's standaard viewport size
-lvh/lvb/lvw/lvi = largest possible dimension in block direction
-svh/svb/svw/svi = smallest possible dimension in block direction
-dvb/dvi = depends on device viewport
-lvmin/svmin/dvmin = viewport minimum
-lvmax/svmax/dvmax = viewport maximum
-cqw/cqi/cqh/cqb = query container
-cqmin/cqmax = dynamic sizing of containing element
+* dvw/dvh ="viewport width" and "viewport height," 
+* ch = character width
+* vi/vb = viewport inline direction/viewport-percentage gebaseerd op de browser's standaard viewport size
+* lvh/lvb/lvw/lvi = largest possible dimension in block direction
+* svh/svb/svw/svi = smallest possible dimension in block direction
+* dvb/dvi = depends on device viewport
+* lvmin/svmin/dvmin = viewport minimum
+* lvmax/svmax/dvmax = viewport maximum
+* cqw/cqi/cqh/cqb = query container
+* cqmin/cqmax = dynamic sizing of containing element
+
+## Column techniek
+
+Dit is een grid based layout waarbij er kolommen worden gebruikt met de "fr" unit. Hierbij schaalt alles onder elkaar wanneer er geen ruimte meer is. Dit werkt ook andersom als het groter moet worden.
+```
+.fancy-text{
+display: grid;
+grid-template-columns: 2fr 3fr auto 1fr;
+}
+h1{grid-column: 2/4;}
+p{grid-column: 3/4;}
+```
+
+## Wat vond ik hiervan 
+
+Ik vond het werk van Nils erg interessant omdat hij zichzelf ook een beetje als designer ziet. De verschillende units waren handig om te leren en de column techniek vind ik zelf heel handig. Zijn presentatie was erg fijn waardoor ik goed de aandacht erbij kon houden.
+
+* Column tehcniek
+* Units
+
+### Weekly Nerd rating
+8/10
 
