@@ -65,4 +65,7 @@ it depends on what:
 
 De presentatie van Jeremy Keith was op een mooie locatie en was in het Engels. Vaak vind ik het dan makkelijker om te volgen. De presentatie ging dit keer niet zozeer over code schrijven wat ik erg fijn vond. Dit keer ging het over declarative design en imperative design. Beide dingen kan je eigenlijk op alles toepassen, management, muziek, coderen enzovoort. De presentatie gaf vooral veel stof om over na te denken en het liet mij vooral nadenken over of ik declarative of imperative fijner vind.
 
+### Weekly Nerd rating
+8,5/10
+
 
