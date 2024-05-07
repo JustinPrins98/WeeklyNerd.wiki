@@ -1,6 +1,6 @@
-# Digitaal toegankelijkheid
+# Digitaal toegankelijk
 
-## Accesibility
+Deze week kwamen Mariek en Pim op bezoek. Ze werken allebei bij Digitaal Toegankelijk. Dit bedrijf wil ervoor zorgen dat iedereen een website kan gebruiken, dus ook mensen met een handicap.
 
 ## Web Content accessibiliyty guidelines
 ### Hoofdonderwerpen.
@@ -28,3 +28,10 @@ Geen enkel element mag 3 keer of meer binnen een seconde flitsen.
 - Beluister jouw scherm met een screenreader.
 - Ga door je site met het toetsenbord.
 - Test met je doelgroep.
+
+## Wat vond ik hiervan?
+
+De presentatie was super interessant maar leek af en toe ook een beetje op reclame voor hun bedrijf. Het leuke aan deze lezing was dat het over toegankelijkheid ging en daar zijn wij op CMD ook erg mee bezig. De presentatie bevatte eigenlijk allerlei simpele tips die je kon toepassen.
+
+### Weekly Nerd rating
+7,5/10
