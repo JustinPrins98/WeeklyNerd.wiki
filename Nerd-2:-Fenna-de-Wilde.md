@@ -70,3 +70,6 @@ Nu ik hier 2 maanden later naar terugkijk, begrijp ik ineens veel meer van Fenna
 ## Wat ga ik meenemen
 * Ik ga mezelf verdiepen in de verschillende aria-labels en kijken of ik ze ook in mijn projecten kan toepassen.
 * Ik ga voortaan meer opletten op kleur, lijnlengte, regelengte en toegankelijkheid. 
+
+### Weekly Nerd rating
+6/10
