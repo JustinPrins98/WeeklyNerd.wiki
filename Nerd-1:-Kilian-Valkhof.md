@@ -78,3 +78,5 @@ scroll-snap-align: start end center;
 
 Deze lezing van Kilian Valkhof vond ik erg veel informatie. Maar ik vond het wel handig aangezien dit over CSS ging want ik vind het leuk om CSS te gebruiken. Ik vond het nuttig om te zien wat er allemaal met CSS mogelijk was en ook hoe simpel alles te coderen was. The Rule of Least Power vond ik ook een interresant principe want wanneer ik iets in javascript maak raak ik al snel de kluts kwijt, ik heb dus sowieso al de voorkeur om zoveel mogelijk met HTML en CSS te coderen. Misschien komt dit ook omdat ik bar weinig van Javascript begrijp en hier nog veel mee moet oefenen, dus mijn mening hierover kan nog veranderen.
 
+### Weekly nerd rating
+7,5/10
