@@ -7,7 +7,7 @@ Nils gaf deze week de weekly nerd, naast dat hij de lezing gaf was hij ook gastd
 
 ## "We want to control everything on the web"
 
-Na de intro ging nieuws vertellen over de wrapper. De wrapper kan op verschillende manieren gebruitk worden om content te centreren.
+Na de intro ging nieuws vertellen over de wrapper. De wrapper kan op verschillende manieren gebruikt worden om content te centreren.
 
 Oude manier
 ```
