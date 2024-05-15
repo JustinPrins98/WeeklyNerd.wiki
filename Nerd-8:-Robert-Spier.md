@@ -33,3 +33,36 @@ Alumni 4 - Full-service agency 2.6k
 ### landschap
 wat is het verschil tussen 2017 en 2025
 inflatie, job roles, flexibiliteit en cultuur.
+
+Het is je eigen verantwoordelijkheid om up to date te blijven in deze wijzigingen.
+- leer de fundamentele dingen
+- blijf nieuwsgierig
+- hou updates bij
+- blijf het leuk vinden
+
+## The Stack
+Als je er eentje kan dan kan je ze allemaal.
+
+## The Money
+Bespreek met elkaar wat je salaris aanbod is.
+Gebruik het internet om te solliciteren.
+Calculeer je maandelijkse kosten.
+### Voordelen
+- Reiskosten
+- Vakantiegeld
+- Pensioen opbouwen
+- Ontwikkelingsbudget
+- Bonus
+- Profit sharing
+- Aandelen
+- Flexibel budget
+- Lease auto
+
+Kijk naar de balans
+
+### Het belangrijkste de sfeer
+immateriële erkenning
+- Leave early on friday
+- Leuke collega's
+- Uitjes
+- Dichtbij huis
